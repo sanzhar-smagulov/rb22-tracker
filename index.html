@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Jarvis: RB22 development tracker</title>
-<meta name="claude:search" content="An unofficial season tracker for Red Bull RB22 upgrades in 2026. Choose one of 23 track outlines to read the changes and see them lit on a rotatable 3D Formula 1 car. Includes stated aims, trade-offs, race stories and tyre stints, plus a second page with the season story.">
+<meta name="description" content="How the Red Bull RB22 developed through the 2026 F1 season: 56 updates across 23 races on an interactive 3D car. Unofficial study project."><meta property="og:title" content="RB22 development tracker, 2026"><meta property="og:description" content="How the Red Bull RB22 developed through the 2026 F1 season: 56 updates across 23 races on an interactive 3D car. Unofficial study project."><meta property="og:type" content="website"><meta property="og:url" content="https://sanzhar-smagulov.github.io/rb22-tracker/">
 <style>
 :root{--bg:#0b0f17;--card:#131a27;--line:#263047;--ink:#e8edf6;--mut:#93a0b8;--acc:#3dff8f}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,sans-serif}
@@ -21,7 +21,7 @@ main{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:14px;pad
 button.v{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer;font:inherit}
 button.v:hover{border-color:var(--acc)}#hint{padding:0 10px 8px;color:var(--mut);font-size:12px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
-.u{cursor:pointer}.u.on{border-color:var(--acc)}.u h3{margin:0 0 4px;font-size:15px}
+.u{cursor:pointer}.u.on{border-color:#2b9dff}.u h3{margin:0 0 4px;font-size:15px}
 .k{font-size:11px;border:1px solid var(--line);border-radius:20px;padding:1px 8px;color:var(--mut);float:right}
 .l{color:var(--mut)}.g{color:#6fd39a}.r{color:#ff8f7a}.card p{margin:4px 0}a{color:#8fbcff}
 .res{display:flex;gap:18px;flex-wrap:wrap}.res div b{display:block;font-size:17px}
@@ -41,7 +41,7 @@ details table{border-collapse:collapse;font-size:12px;margin-top:6px}details td,
 #tabs{display:flex;gap:6px;margin-top:12px;border-bottom:1px solid var(--line)}#tabs button{background:none;border:0;border-bottom:2px solid transparent;color:var(--mut);font:600 15px system-ui;padding:9px 12px;margin-bottom:-1px;cursor:pointer}
 #tabs button[aria-selected=true]{color:var(--ink);border-color:#f2c744}#tabs button:focus-visible{outline:2px solid var(--acc)}[hidden]{display:none!important}#season{margin-top:14px}#gt{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}.ph button{margin-top:4px}
 </style></head><body>
-<header><h1>JARVIS · RB22 development, 2026</h1><p>How one car changed across 23 races..</p><div id="tabs" role="tablist"><button role="tab" id="tb-races" aria-controls="races" aria-selected="true">Race by race</button><button role="tab" id="tb-season" aria-controls="season" aria-selected="false">Season story</button></div></header>
+<header><h1>JARVIS · RB22 development, 2026</h1><p>How one car changed across 23 races.</p><div id="tabs" role="tablist"><button role="tab" id="tb-races" aria-controls="races" aria-selected="true">Race by race</button><button role="tab" id="tb-season" aria-controls="season" aria-selected="false">Season story</button></div></header>
 <div id="races" role="tabpanel" aria-labelledby="tb-races">
 <nav id="tracks"></nav>
 <main>
